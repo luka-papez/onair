@@ -111,7 +111,7 @@ class FakeLLM:
         while self._recent and now - self._recent[0] >= 1.0:
             self._recent.popleft()
         if len(self._recent) >= self.requests_per_second:
-            raise RateLimitError(retry_after=round(1.0 - (now - self._recent[0]), 2))
+            raise RateLimitError(retry_after=max(0.05, math.ceil((1.0 - (now - self._recent[0])) * 20) / 20))
         self._recent.append(now)
 
     def _judge(self, system: str, user: str, temperature: float) -> str:
