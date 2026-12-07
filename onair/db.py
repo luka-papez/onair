@@ -10,7 +10,7 @@ from pathlib import Path
 
 from . import sample_data
 
-DEFAULT_PATH = Path(__file__).resolve().parent.parent / "sweepstakes.db"
+DEFAULT_PATH = Path(__file__).resolve().parent.parent / "onair.db"
 
 SCHEMA = """
 CREATE TABLE stations (
@@ -49,7 +49,7 @@ CREATE INDEX entries_contest_id ON entries(contest_id);
 
 def connect(path: str | Path | None = None) -> sqlite3.Connection:
     """Open the database, creating it with sample data the first time."""
-    path = Path(path or os.environ.get("SWEEPSTAKES_DB") or DEFAULT_PATH)
+    path = Path(path or os.environ.get("ONAIR_DB") or DEFAULT_PATH)
     is_new = not path.exists()
     conn = sqlite3.connect(path)
     conn.row_factory = sqlite3.Row

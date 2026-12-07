@@ -1,14 +1,14 @@
 import pytest
 
-from sweepstakes import db
-from sweepstakes.llm import FakeLLM
+from onair import db
+from onair.llm import FakeLLM
 
 
 @pytest.fixture
 def conn(tmp_path, monkeypatch):
     """A fresh database with the sample data, used by the code under test and the CLI."""
     path = tmp_path / "test.db"
-    monkeypatch.setenv("SWEEPSTAKES_DB", str(path))
+    monkeypatch.setenv("ONAIR_DB", str(path))
     connection = db.connect(path)
     yield connection
     connection.close()

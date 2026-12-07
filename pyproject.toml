@@ -1,5 +1,5 @@
 [project]
-name = "sweepstakes"
+name = "onair"
 version = "0.1.0"
 description = "Sample app for Python interviews: radio contests judged by a language model."
 requires-python = ">=3.11"

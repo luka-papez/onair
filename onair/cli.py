@@ -1,4 +1,4 @@
-"""Command line interface: python -m sweepstakes <command>."""
+"""Command line interface: python -m onair <command>."""
 
 from __future__ import annotations
 
@@ -11,7 +11,7 @@ from .llm import get_llm
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="python -m sweepstakes", description="Run radio contests.")
+    parser = argparse.ArgumentParser(prog="python -m onair", description="Run radio contests.")
     commands = parser.add_subparsers(dest="command", required=True)
 
     reset = commands.add_parser("reset", help="wipe the database and load the sample data")

@@ -1,4 +1,4 @@
-"""Sample stations, contests and entries for `python -m sweepstakes reset`."""
+"""Sample stations, contests and entries for `python -m onair reset`."""
 
 from __future__ import annotations
 

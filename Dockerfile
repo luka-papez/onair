@@ -8,4 +8,4 @@ COPY requirements-dev.txt /tmp/requirements-dev.txt
 RUN pip install --no-cache-dir -r /tmp/requirements-dev.txt
 
 WORKDIR /app
-CMD ["python", "-m", "sweepstakes", "contests"]
+CMD ["python", "-m", "onair", "contests"]

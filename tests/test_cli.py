@@ -1,4 +1,4 @@
-from sweepstakes.cli import main
+from onair.cli import main
 
 
 def test_contests_lists_every_contest(conn, capsys):

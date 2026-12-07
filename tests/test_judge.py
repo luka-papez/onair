@@ -1,4 +1,4 @@
-from sweepstakes import db, judge
+from onair import db, judge
 
 
 def test_judge_entry_returns_the_models_score_and_reason(llm):

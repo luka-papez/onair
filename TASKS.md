@@ -13,12 +13,12 @@ sharing your screen, so please read it beforehand but **don't start it before th
 
 **Before the call:** get the app running on your own computer as the [README](README.md) explains
 (Codespaces only as a fallback). When the call starts, have a terminal open with
-`python -m sweepstakes contests` working, and be ready to share your screen.
+`python -m onair contests` working, and be ready to share your screen.
 
 During the call, build this:
 
 When a contest has been judged, the DJ wants a short shout-out to read on air about the best
-entries. Add a command, `python -m sweepstakes shoutout <contest_id>`, that:
+entries. Add a command, `python -m onair shoutout <contest_id>`, that:
 
 1. Takes the **3 highest-scoring** entries of the contest. Entries that haven't been judged yet don't
    count. If two entries have the same score, the one that was **entered earlier** comes first.

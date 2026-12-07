@@ -1,6 +1,6 @@
 from datetime import UTC, datetime, timedelta
 
-from sweepstakes import db
+from onair import db
 
 
 def test_sample_data_has_four_contests(conn):
