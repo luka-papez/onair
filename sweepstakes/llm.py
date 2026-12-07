@@ -57,7 +57,7 @@ class FakeLLM:
         *,
         latency: float = 0.5,
         requests_per_second: int = 10,
-        error_rate: float = 0.02,
+        error_rate: float = 0.005,
         format_error_rate: float = 0.15,
         seed: int | None = None,
     ):
