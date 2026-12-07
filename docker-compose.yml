@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    # Run as your host user so files created in the container (the database) stay yours.
+    user: "${UID:-1000}:${GID:-1000}"
+    volumes:
+      - .:/app

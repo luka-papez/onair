@@ -1,0 +1,10 @@
+{
+    "name": "Sweepstakes",
+    "image": "mcr.microsoft.com/devcontainers/python:3.13",
+    "postCreateCommand": "pip install -r requirements-dev.txt && python -m sweepstakes reset",
+    "customizations": {
+        "vscode": {
+            "extensions": ["ms-python.python"]
+        }
+    }
+}

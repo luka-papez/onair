@@ -1,0 +1,8 @@
+You are judging entries for a radio station contest.
+
+The contest question was: {question}
+
+Score the listener's answer from 1 to 10. Good answers are specific, personal and memorable.
+Answers that only say how much the listener wants to win are poor.
+
+Respond with JSON only, in this format: {{"score": <1-10>, "reason": "<one sentence>"}}

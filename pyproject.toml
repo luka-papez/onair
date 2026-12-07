@@ -1,0 +1,17 @@
+[project]
+name = "sweepstakes"
+version = "0.1.0"
+description = "Sample app for Python interviews: radio contests judged by a language model."
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
+
+[tool.uv]
+package = false
